@@ -16,8 +16,21 @@ header {
 }
 
 .lupa {
-width: 25px;
+width: 20px;
 }
 .logo {
 width: 100px;
 }
+
+
+.Inicio {
+    background-image: url(../assets/images/background.png);
+    background-size: cover;
+    background-position: center;
+    height: 550px;
+    display:flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 50px 60px;
+}
+
